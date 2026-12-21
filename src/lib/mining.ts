@@ -73,6 +73,8 @@ export function useMining(onStop: () => void) {
     const ticket = ++intent.current;
     pending.current = true;
     miner.current?.destroy(); miner.current = null;
+    running.current = false; started.current = 0; current.current = initialState;
+    setSession(n => n + 1); setElapsed(0); setHistory([]);
     setState({ ...initialState, running: true, phase: 'loading', status: 'Loading the mining engine…' });
     try {
       if (new URL(bridge).hostname.endsWith('.onrender.com')) {
@@ -105,7 +107,6 @@ export function useMining(onStop: () => void) {
       rx.on('error', (failure: { message: string }) => { if (ticket === intent.current) { setError(failure.message); stopCallback.current(); } });
       rx.on('consent-request', (request: { accept: () => boolean }) => { if (ticket === intent.current && !document.hidden) request.accept(); });
       if (rx.state.error) throw new Error(rx.state.error.message);
-      setSession(n => n + 1); setElapsed(0); setHistory([]);
       rx.start();
     } catch (failure) {
       if (ticket !== intent.current) return;
