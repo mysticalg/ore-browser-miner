@@ -58,7 +58,7 @@ export function parseEurostat(json) {
   const geoPosition = json.id.indexOf('geo');
   const stride = position => json.size.slice(position + 1).reduce((a, b) => a * b, 1);
   for (const [geo, geoIndex] of Object.entries(geoIndices)) {
-    if (geo.length !== 2 || geo === 'UK') continue;
+    if (geo.length !== 2 || ['UK', 'EA', 'EU'].includes(geo)) continue;
     const times = Object.entries(timeIndices).sort(([a], [b]) => b.localeCompare(a));
     for (const [period, timeIndex] of times) {
       const value = json.value[Number(geoIndex) * stride(geoPosition) + Number(timeIndex) * stride(timePosition)];
@@ -79,7 +79,7 @@ const tasks = [
     url.search = new URLSearchParams({ lang: 'en', currency: 'EUR', nrg_cons: 'KWH2500-4999', tax: 'I_TAX', unit: 'KWH', siec: 'E7000', sinceTimePeriod: String(new Date().getUTCFullYear() - 2) }).toString();
     const regions = parseEurostat(await (await get(url)).json());
     const countries = new Set(regions.map(x => x.country));
-    data.regions = [...data.regions.filter(x => !countries.has(x.country)), ...regions];
+    data.regions = [...data.regions.filter(x => !countries.has(x.country) && !['EA', 'EU'].includes(x.country)), ...regions];
   }],
   ...['SOL', 'ETH'].map(coin => [coin, async () => {
     const [metadata, simulator] = await Promise.all([

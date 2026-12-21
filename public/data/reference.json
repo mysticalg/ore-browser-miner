@@ -9,18 +9,7 @@
       "sourceName": "Ofgem · GB average, Direct Debit",
       "sourceUrl": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
       "note": "Great Britain average unit rate. Regional and supplier tariffs vary. Excludes existing standing charges; Northern Ireland is not covered.",
-      "checkedAt": "2026-12-21T05:47:52.063Z"
-    },
-    {
-      "country": "EA",
-      "state": "",
-      "rate": 0.2851,
-      "currency": "EUR",
-      "period": "2026-S1",
-      "sourceName": "Eurostat · household average",
-      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
-      "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.823Z"
     },
     {
       "country": "BE",
@@ -31,7 +20,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "BG",
@@ -42,7 +31,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "CZ",
@@ -53,7 +42,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "DK",
@@ -64,7 +53,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "DE",
@@ -75,7 +64,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "EE",
@@ -86,7 +75,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "IE",
@@ -97,7 +86,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "GR",
@@ -108,7 +97,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "ES",
@@ -119,7 +108,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "FR",
@@ -130,7 +119,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "HR",
@@ -141,7 +130,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "IT",
@@ -152,7 +141,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "CY",
@@ -163,7 +152,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "LV",
@@ -174,7 +163,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "LT",
@@ -185,7 +174,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "LU",
@@ -196,7 +185,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "HU",
@@ -207,7 +196,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "MT",
@@ -218,7 +207,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "NL",
@@ -229,7 +218,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "AT",
@@ -240,7 +229,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "PL",
@@ -251,7 +240,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "PT",
@@ -262,7 +251,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "RO",
@@ -273,7 +262,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "SI",
@@ -284,7 +273,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "SK",
@@ -295,7 +284,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "FI",
@@ -306,7 +295,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "SE",
@@ -317,7 +306,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "IS",
@@ -328,7 +317,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "LI",
@@ -339,7 +328,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "NO",
@@ -350,7 +339,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "BA",
@@ -361,7 +350,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "ME",
@@ -372,7 +361,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "MD",
@@ -383,7 +372,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "MK",
@@ -394,7 +383,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "GE",
@@ -405,7 +394,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "AL",
@@ -416,7 +405,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "RS",
@@ -427,7 +416,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "TR",
@@ -438,7 +427,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "XK",
@@ -449,7 +438,7 @@
       "sourceName": "Eurostat · household average",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
       "note": "National household average, 2,500–4,999 kWh/year, all taxes included. Reported in EUR even outside the euro area.",
-      "checkedAt": "2026-12-21T05:47:52.078Z"
+      "checkedAt": "2026-12-21T05:53:20.894Z"
     },
     {
       "country": "US",
@@ -460,7 +449,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.103Z"
+      "checkedAt": "2026-12-21T05:53:20.926Z"
     },
     {
       "country": "US",
@@ -471,7 +460,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.103Z"
+      "checkedAt": "2026-12-21T05:53:20.926Z"
     },
     {
       "country": "US",
@@ -482,7 +471,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.103Z"
+      "checkedAt": "2026-12-21T05:53:20.926Z"
     },
     {
       "country": "US",
@@ -493,7 +482,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.103Z"
+      "checkedAt": "2026-12-21T05:53:20.926Z"
     },
     {
       "country": "US",
@@ -504,7 +493,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.103Z"
+      "checkedAt": "2026-12-21T05:53:20.926Z"
     },
     {
       "country": "US",
@@ -515,7 +504,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.103Z"
+      "checkedAt": "2026-12-21T05:53:20.926Z"
     },
     {
       "country": "US",
@@ -526,7 +515,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.103Z"
+      "checkedAt": "2026-12-21T05:53:20.926Z"
     },
     {
       "country": "US",
@@ -537,7 +526,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.103Z"
+      "checkedAt": "2026-12-21T05:53:20.926Z"
     },
     {
       "country": "US",
@@ -548,7 +537,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.103Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -559,7 +548,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.103Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -570,7 +559,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.103Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -581,7 +570,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -592,7 +581,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -603,7 +592,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -614,7 +603,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -625,7 +614,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -636,7 +625,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -647,7 +636,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -658,7 +647,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -669,7 +658,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -680,7 +669,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -691,7 +680,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -702,7 +691,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -713,7 +702,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -724,7 +713,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -735,7 +724,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -746,7 +735,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -757,7 +746,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -768,7 +757,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -779,7 +768,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -790,7 +779,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -801,7 +790,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -812,7 +801,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -823,7 +812,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -834,7 +823,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -845,7 +834,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -856,7 +845,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -867,7 +856,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -878,7 +867,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -889,7 +878,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -900,7 +889,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -911,7 +900,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -922,7 +911,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -933,7 +922,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -944,7 +933,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -955,7 +944,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.104Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -966,7 +955,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -977,7 +966,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -988,7 +977,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -999,7 +988,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -1010,7 +999,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -1021,7 +1010,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -1032,7 +1021,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -1043,7 +1032,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -1054,7 +1043,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -1065,7 +1054,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -1076,7 +1065,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -1087,7 +1076,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -1098,7 +1087,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -1109,7 +1098,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -1120,7 +1109,7 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     },
     {
       "country": "US",
@@ -1131,31 +1120,31 @@
       "sourceName": "EIA · residential average",
       "sourceUrl": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
       "note": "Published average residential electricity price, not your individual utility tariff. Includes delivered electricity costs.",
-      "checkedAt": "2026-12-21T05:47:52.105Z"
+      "checkedAt": "2026-12-21T05:53:20.927Z"
     }
   ],
   "coins": {
     "ETH": {
       "minimum": 0.025,
       "paymentEnabled": true,
-      "rewardPerDayAt1000": 0.00001388,
+      "rewardPerDayAt1000": 0.00001374,
       "poolFee": 0.01,
-      "generatedAt": "2026-12-21T05:47:52.129Z",
-      "checkedAt": "2026-12-21T05:47:52.194Z",
+      "generatedAt": "2026-12-21T05:52:20.891Z",
+      "checkedAt": "2026-12-21T05:53:20.863Z",
       "sourceUrl": "https://unmineable.com/api",
       "metadataSourceUrl": "https://unmineable.com/coins/ETH"
     },
     "SOL": {
       "minimum": 0.05,
       "paymentEnabled": true,
-      "rewardPerDayAt1000": 0.00035489,
+      "rewardPerDayAt1000": 0.00035098,
       "poolFee": 0.01,
-      "generatedAt": "2026-12-21T05:47:52.127Z",
-      "checkedAt": "2026-12-21T05:47:52.191Z",
+      "generatedAt": "2026-12-21T05:53:20.844Z",
+      "checkedAt": "2026-12-21T05:53:20.887Z",
       "sourceUrl": "https://unmineable.com/api",
       "metadataSourceUrl": "https://unmineable.com/coins/SOL"
     }
   },
-  "generatedAt": "2026-12-21T05:47:51.881Z",
+  "generatedAt": "2026-12-21T05:53:20.697Z",
   "errors": []
 }
