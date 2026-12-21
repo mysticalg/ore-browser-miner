@@ -20,9 +20,11 @@ A wallet-first, consent-based browser miner with an honest energy-cost calculato
 
 GitHub Pages hosts the application and its reference data. It cannot run a persistent WebSocket-to-Stratum bridge.
 
-The Node server in `server/` implements the bridge. `public/runtime.json` supplies its `wss://…/mine` URL to the Pages application. If this URL is empty, the published wallet and cost tools work, and the interface clearly says mining needs a bridge. **An empty bridge URL does not mean that live mining is activated.**
+The Node server in `server/` implements the bridge. The public site is configured through `public/runtime.json` to use **`wss://ore-mining-bridge.onrender.com/mine`**. Its readiness endpoint is https://ore-mining-bridge.onrender.com/health. The deployed bridge was verified with a real pool login and RandomX mining job.
 
-Deploy the included `render.yaml` to a Render account, then place the resulting `wss://SERVICE.onrender.com/mine` URL in `public/runtime.json` and commit. The Pages workflow redeploys automatically. Render free services may sleep; the app warms them before connecting. The public server handles messages only; it does not mine on the hosting provider's CPU.
+The Render service runs on the Free compute plan. It was created from the public Git repository URL with Auto-Deploy off. Later backend changes require **Manual Deploy → Deploy latest commit** in the Render Dashboard. GitHub Pages frontend/data deploys remain automatic. The Dashboard deployment uses `npm ci --include=dev && npm run build`, followed by `npm start`; the configuration template below remains available for separate deployments.
+
+To host a separate bridge, deploy the included `render.yaml` to a Render account, then place the resulting `wss://SERVICE.onrender.com/mine` URL in `public/runtime.json` and commit. The Pages workflow redeploys automatically. Render free services may sleep; the app warms them before connecting. The public server handles messages only; it does not mine on the hosting provider's CPU.
 
 [Deploy the bridge with Render](https://render.com/deploy?repo=https://github.com/mysticalg/ore-browser-miner)
 
